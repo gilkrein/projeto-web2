@@ -15,6 +15,13 @@ Demonstrar a integração entre um frontend dinâmico (HTML/CSS/JS) e um backend
 - `/backend`: Servidor Express e conexão com o banco.
 - `/frontend`: Interface do usuário e lógica de integração.
 
+## 🧠 O que aprendi
+Durante o desenvolvimento deste projeto, pude consolidar as seguintes competências técnicas e práticas:
+- **Criação de rotas CRUD no Express:** Estruturação de uma API RESTful para criar, ler, atualizar e deletar dados.
+- **Integração Fetch/JSON:** Comunicação assíncrona eficiente entre o frontend e o backend, consumindo APIs e manipulando dados no formato JSON.
+- **Conexão com PostgreSQL via `pg`:** Modelagem do banco de dados, configuração da conexão e execução de queries SQL diretamente pelo Node.js.
+- **Organização Arquitetural Frontend/Backend:** Separação clara de responsabilidades entre a interface visual do usuário e a lógica de negócios do servidor.
+
 ## ⚙️ Instalação e Execução
 
 ### 1. Requisitos
