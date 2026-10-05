@@ -1,5 +1,5 @@
 // frontend/js/api.js
-const URL_API = 'http://localhost:3000/tarefas';
+const URL_API = 'https://lista-gk.onrender.com/tarefas';
 
 const apiLocal = {
     // Busca todas as tarefas do banco de dados (GET)

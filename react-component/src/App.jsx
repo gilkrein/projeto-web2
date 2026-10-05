@@ -4,7 +4,7 @@ function App() {
   const [total, setTotal] = useState(0)
 
   useEffect(() => {
-    fetch('http://localhost:3000/tarefas')
+    fetch('https://lista-gk.onrender.com/tarefas')
       .then(res => res.json())
       .then(dados => setTotal(dados.length))
       .catch(err => console.error(err))

@@ -98,7 +98,7 @@ async function toggleTarefa(id) {
         
         // Faz a chamada PUT para o backend
         try {
-            const res = await fetch(`http://localhost:3000/tarefas/${id}`, {
+            const res = await fetch(`https://lista-gk.onrender.com/tarefas/${id}`, {
                 method: 'PUT',
                 headers: { 'Content-Type': 'application/json' },
                 body: JSON.stringify({ status: novoStatus })
