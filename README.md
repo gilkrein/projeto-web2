@@ -2,6 +2,8 @@
 
 Aplicação web completa para gerenciamento de tarefas, desenvolvida para a disciplina de Programação para Web II (2026.1). O projeto utiliza uma arquitetura Full-Stack com persistência real em banco de dados.
 
+Link: https://lista-gk-frontend.vercel.app/
+
 ## 🚀 Objetivo
 Demonstrar a integração entre um frontend dinâmico (HTML/CSS/JS) e um backend (Node.js/Express) utilizando PostgreSQL para armazenamento de dados.
 
